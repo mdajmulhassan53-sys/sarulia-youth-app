@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f32">
+  <title>সারুলিয়া মধ্যপাড়া সামাজিক যুব সংগঠন</title>
+  <style>
+    :root{font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;color:#1c3028;background:#f4f7f3;font-synthesis:none}
+    *{box-sizing:border-box}
+    body{margin:0}
+    header{background:linear-gradient(125deg,#123f32,#247451);color:white;padding:22px max(20px,calc((100vw - 1060px)/2));}
+    .brand{display:flex;align-items:center;gap:14px}.brand-mark{width:48px;height:48px;border-radius:16px;background:#ffffff20;display:grid;place-items:center;font-size:26px}
+    h1{font-size:clamp(17px,3vw,24px);margin:0;font-weight:700}.tagline{margin:4px 0 0;color:#d4e8dc;font-size:13px}
+    main{max-width:1060px;margin:26px auto;padding:0 20px}
+    .creator{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid #e6ece6;border-radius:20px;padding:14px 18px;box-shadow:0 8px 26px #173a2410}
+    .creator img{width:74px;height:74px;border-radius:50%;object-fit:cover;object-position:center 25%;border:3px solid #e6f1e7}
+    .creator-label{font-size:12px;color:#577061;margin-bottom:3px}.creator-name{font-weight:700;font-size:17px}.creator-sub{font-size:13px;color:#718077;margin-top:3px}
+    .toolbar{display:flex;gap:12px;margin:24px 0 16px}.search-wrap{position:relative;flex:1}
+    .search-wrap span{position:absolute;left:15px;top:12px;color:#718077;font-size:20px}
+    input,button{font:inherit}.search{width:100%;height:48px;border:1px solid #dfe7df;border-radius:13px;background:#fff;padding:0 14px 0 44px;outline:none}
+    .search:focus,input:focus{border-color:#428763;box-shadow:0 0 0 3px #42876320}
+    .add{border:0;border-radius:13px;background:#1a6849;color:#fff;padding:0 20px;font-weight:700;cursor:pointer;white-space:nowrap}.add:hover{background:#14563c}
+    .list-head{display:flex;justify-content:space-between;align-items:center;margin:15px 3px;color:#66766d;font-size:14px}.count{font-weight:700;color:#284f3b}
+    .members{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:13px}
+    .member{display:flex;align-items:center;gap:13px;background:white;border:1px solid #e7ece7;border-radius:17px;padding:14px;min-width:0;box-shadow:0 4px 16px #173a2408}
+    .avatar{width:54px;height:54px;flex:none;border-radius:50%;object-fit:cover;background:#e8f1e9;color:#286145;display:grid;place-items:center;font-size:21px;font-weight:700}
+    .details{min-width:0;flex:1}.name{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.phone{display:block;color:#718077;font-size:14px;text-decoration:none;margin-top:4px}
+    .actions{display:flex;gap:6px}.icon-btn{width:37px;height:37px;display:grid;place-items:center;border:1px solid #e9eee9;border-radius:11px;background:white;color:#327453;text-decoration:none;cursor:pointer}
+    .icon-btn:hover{background:#eef6ef}.empty{grid-column:1/-1;text-align:center;padding:42px 12px;color:#758279;background:white;border-radius:17px;border:1px dashed #dce5dc}
+    footer{text-align:center;color:#8a958d;font-size:12px;padding:28px 20px}
+    dialog{border:0;border-radius:20px;padding:0;width:min(440px,calc(100% - 28px));box-shadow:0 25px 90px #10281b40}
+    dialog::backdrop{background:#10241db3;backdrop-filter:blur(3px)}.form{padding:24px}.form h2{margin:0 0 18px;font-size:20px}
+    .field{display:block;margin:13px 0;color:#53645a;font-size:13px;font-weight:600}.field input{display:block;width:100%;margin-top:7px;height:45px;padding:0 12px;border:1px solid #dfe7df;border-radius:10px;outline:none;color:#20372a}
+    .photo-row{display:flex;align-items:center;gap:12px;margin-bottom:8px}.photo-preview{height:60px;width:60px;object-fit:cover;border-radius:50%;background:#edf3ed}
+    .photo-input{max-width:250px;font-size:12px}.form-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}
+    .cancel,.save{height:42px;border-radius:11px;padding:0 16px;cursor:pointer}.cancel{background:white;border:1px solid #dfe7df;color:#40554a}.save{background:#1a6849;border:0;color:white;font-weight:700}
+    @media(max-width:560px){main{margin:17px auto}.toolbar{gap:8px}.add{padding:0 13px}.creator{padding:12px}.creator img{width:62px;height:62px}.members{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div><h1>সারুলিয়া মধ্যপাড়া সামাজিক যুব সংগঠন</h1><p class="tagline">সদস্য পরিচিতি ও যোগাযোগ</p></div>
+    </div>
+  </header>
+  <main>
+    <section class="creator" aria-label="অ্যাপ ক্রিয়েটর">
+      <img src="./creator.jpg" alt="অ্যাপ ক্রিয়েটর">
+      <div><div class="creator-label">অ্যাপ ক্রিয়েটর</div><div class="creator-name">সারুলিয়া মধ্যপাড়া সামাজিক যুব সংগঠন</div><div class="creator-sub">সদস্য পরিচিতি ও যোগাযোগ</div></div>
+    </section>
+    <div class="toolbar">
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" class="search" type="search" placeholder="নাম বা মোবাইল নাম্বার দিয়ে খুঁজুন" autocomplete="off"></label>
+      <button id="add" class="add" type="button">＋ সদস্য যোগ</button>
+    </div>
+    <div class="list-head"><span>সদস্য তালিকা</span><span id="count" class="count"></span></div>
+    <section id="members" class="members" aria-live="polite"></section>
+  </main>
+  <footer>সারুলিয়া মধ্যপাড়া সামাজিক যুব সংগঠন</footer>
+
+  <dialog id="editor">
+    <form id="member-form" class="form">
+      <h2 id="form-title">নতুন সদস্য</h2>
+      <div class="photo-row"><img id="photo-preview" class="photo-preview" alt=""><input id="photo" class="photo-input" type="file" accept="image/*"></div>
+      <label class="field">সদস্যের নাম<input id="name" name="name" required maxlength="80" placeholder="পূর্ণ নাম"></label>
+      <label class="field">মোবাইল নাম্বার<input id="phone" name="phone" required type="tel" maxlength="24" placeholder="01XXXXXXXXX"></label>
+      <div class="form-actions"><button id="cancel" class="cancel" type="button">বাতিল</button><button class="save" type="submit">সংরক্ষণ</button></div>
+    </form>
+  </dialog>
+  <script>
+    const KEY = "sarulia-members-v1";
+    const seed = [
+      {id:"m1",name:"মোঃ আব্দুল করিম",phone:"01700000001",photo:""},
+      {id:"m2",name:"মোছা: রাবিয়া সুলতানা",phone:"01700000002",photo:""},
+      {id:"m3",name:"মোঃ নাসির উদ্দিন",phone:"01700000003",photo:""}
+    ];
+    let members;
+    try { members = JSON.parse(localStorage.getItem(KEY)) || seed; } catch { members = seed; }
+    let editingId = null, selectedPhoto = "";
+    const $ = id => document.getElementById(id);
+    const escapeHtml = text => String(text).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+    function saveMembers(){ localStorage.setItem(KEY, JSON.stringify(members)); }
+    function render(){
+      const query = $("search").value.trim().toLocaleLowerCase();
+      const filtered = members.filter(m => `${m.name} ${m.phone}`.toLocaleLowerCase().includes(query));
+      $("count").textContent = `${filtered.length} জন`;
+      $("members").innerHTML = filtered.length ? filtered.map(m => {
+        const avatar = m.photo ? `<img class="avatar" src="${escapeHtml(m.photo)}" alt="">` : `<div class="avatar">${escapeHtml(m.name.slice(0,1))}</div>`;
+        return `<article class="member">${avatar}<div class="details"><div class="name">${escapeHtml(m.name)}</div><a class="phone" href="tel:${escapeHtml(m.phone)}">${escapeHtml(m.phone)}</a></div><div class="actions"><a class="icon-btn" href="tel:${escapeHtml(m.phone)}" aria-label="ফোন করুন">☎</a><button class="icon-btn edit" type="button" data-id="${escapeHtml(m.id)}" aria-label="সম্পাদনা">✎</button></div></article>`;
+      }).join("") : `<div class="empty">কোনো সদস্য পাওয়া যায়নি</div>`;
+      document.querySelectorAll(".edit").forEach(button => button.addEventListener("click", () => openEditor(button.dataset.id)));
+    }
+    function openEditor(id=null){
+      editingId = id;
+      const member = id ? members.find(m => m.id === id) : null;
+      $("form-title").textContent = member ? "সদস্যের তথ্য আপডেট" : "নতুন সদস্য";
+      $("name").value = member?.name || "";
+      $("phone").value = member?.phone || "";
+      selectedPhoto = member?.photo || "";
+      $("photo-preview").src = selectedPhoto || "./creator.jpg";
+      $("photo").value = "";
+      $("editor").showModal();
+    }
+    $("search").addEventListener("input", render);
+    $("add").addEventListener("click", () => openEditor());
+    $("cancel").addEventListener("click", () => $("editor").close());
+    $("photo").addEventListener("change", event => {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      if (file.size > 2_000_000) { alert("অনুগ্রহ করে ২ MB-এর ছোট ছবি নির্বাচন করুন।"); event.target.value = ""; return; }
+      const reader = new FileReader();
+      reader.onload = () => { selectedPhoto = reader.result; $("photo-preview").src = selectedPhoto; };
+      reader.onerror = () => alert("ছবিটি পড়া যায়নি। আবার চেষ্টা করুন।");
+      reader.readAsDataURL(file);
+    });
+    $("member-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const member = {id:editingId || crypto.randomUUID(), name:$("name").value.trim(), phone:$("phone").value.trim(), photo:selectedPhoto};
+      if (!member.name || !member.phone) return;
+      if (editingId) members = members.map(current => current.id === editingId ? member : current);
+      else members.unshift(member);
+      try { saveMembers(); } catch { alert("এই ব্রাউজারে তথ্য সংরক্ষণের জায়গা পূর্ণ। ছোট ছবি দিয়ে আবার চেষ্টা করুন।"); return; }
+      $("editor").close();
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>
